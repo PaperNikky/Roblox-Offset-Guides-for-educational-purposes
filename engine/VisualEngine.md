@@ -25,5 +25,5 @@ Then f5 to decompile an it should look like this
 ```
 You wanna look for the first byte above the string 
 
-now take that byte's rva (8A117F0 in this example) and you add 18 (hexidecimal) 
+now take that byte's rva (8A117F0 in this example) and you add 18 (hexadecimal) 
 and there is your VisualEnginePointer (0x8a11808 in this example)
