@@ -4,15 +4,15 @@ So, because IDA pro might be confusing for new people, and my writing style does
 
 Keybinds are a big thing in IDA, because, well, let's be honest without them you aren't doing shit.
 
-Whenever I say "decompile" or sometimes "open function", the keybind I mean is **F5**, that opens pseudo C code view showing the decompiled code of the specific function.
+Whenever I say "decompile" or sometimes "open function", the keybind I mean is ***F5***, that opens pseudo C code view showing the decompiled code of the specific function.
 
-Whenever I say "string" or "search for string" I mean keybind **SHIFT + F12**, which opens a list of all strings in the binary, then for "search" part, you have to press **CTRL + F**, that will let you type and search for strings you need.
+Whenever I say "string" or "search for string" I mean keybind ***SHIFT + F12***, which opens a list of all strings in the binary, then for "search" part, you have to press ***CTRL + F***, that will let you type and search for strings you need.
 
-Keybind **X:** opens xrefs (cross references) to a function, cross references are where function is being used in other functions, sounds confusing but will make sense whenever you use that.
+Keybind ***X:*** opens xrefs (cross references) to a function, cross references are where function is being used in other functions, sounds confusing but will make sense whenever you use that.
 
-Keybind **CTRL + X:** shows cross references to a selected function or string.
+Keybind ***CTRL + X:*** shows cross references to a selected function or string.
 
-Keybind **SHIFT + F4:** isn't used often in the guides, but it does let you get some great offsets. That keybind opens names window, which I mainly use for RTTI searches, **CTRL + F** lets you type and search for names that you need.
+Keybind ***SHIFT + F4:*** isn't used often in the guides, but it does let you get some great offsets. That keybind opens names window, which I mainly use for RTTI searches, ***CTRL + F*** lets you type and search for names that you need.
 
 # ABBREVIATIONS
 
