@@ -52,7 +52,7 @@ NO STRING, take luaC_step offset, without it you can't proceed (i have guide on 
         if ( a2 != 0 )
 ```
 
-basically, look for scond rva that is above != 0 and above if block, then, double click that, in that function scroll till the very end
+basically, look for second rva that is above != 0 and above if block, then, double click that, in that function scroll till the very end
 
 ```c
             }
@@ -128,7 +128,7 @@ LABEL_31:
   return a3;
 ```
 
-literally the last rva in that fuction, double click that
+literally the last rva in that function, double click that
 
 ```c
         a4: *(unsigned __int8 *)(a2 + 2));
@@ -180,7 +180,7 @@ so the offset is 0x261D6B0
 <details>
 <summary><b>verify</b></summary>
 
-3 args, ypu
+3 args, yup
 
 ```c
 __int64 __fastcall sub_25C5110(__int64 a1, __int64 a2, __int64 a3)
