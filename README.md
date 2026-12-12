@@ -11,6 +11,8 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 > **Updated to version-70bb79661b974de9** (latest)
 >
 > **No issues!**
+>
+> Please refer to [Explanation.md](https://github.com/papernikky/Roblox-Offset-Guides-for-educational-purposes/blob/main/Explanation.md) if you don't understand the keybinds or terminology used in my guides. If questions remain, feel free to reach out to me.
 
 # DISCLAIMER
 
