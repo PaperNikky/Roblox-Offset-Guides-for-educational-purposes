@@ -14,7 +14,7 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 >
 > Please refer to [Explanation.md](https://github.com/papernikky/Roblox-Offset-Guides-for-educational-purposes/blob/main/Explanation.md) if you don't understand the keybinds or terminology used in my guides. If questions remain, feel free to reach out to me.
 >
-> Android guides are WIP (Work In Progress), so they will not be as good as Windows ones for now. They will be at /Android while Windows is in the main directory. A dedicated repositofy for Android Guides: [Roblox Android Offset Guides](https://github.com/papernikky/Roblox-Android-Offset-Guides)
+> Android guides are WIP (Work In Progress). A dedicated repository for Android Guides: [Roblox Android Offset Guides](https://github.com/papernikky/Roblox-Android-Offset-Guides)
 
 # DISCLAIMER
 
