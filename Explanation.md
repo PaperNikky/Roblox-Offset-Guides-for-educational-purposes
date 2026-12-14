@@ -6,7 +6,7 @@ Keybinds are a big thing in IDA, because, well, let's be honest, without them yo
 
 Whenever I say "decompile" or sometimes "open function", the keybind I mean is ***F5***. That opens pseudo C code view, showing the decompiled code of the specific function.
 
-Whenever I say "string" or "search for string" I mean keybind ***SHIFT + F12***, which opens a list of all strings in the binary, then for "search" part, you have to press ***CTRL + F***, that will let you type and search for strings you need.
+Whenever I say "string" or "search for string" I mean keybind ***SHIFT + F12***, which opens a list of most strings in the binary, then for "search" part, you have to press ***CTRL + F***, that will let you type and search for strings you need.
 
 Keybind ***X:*** opens xrefs (cross references) to a function, cross references are where function is being used in other functions, sounds confusing but will make sense whenever you use that. On a specific function xref, sometimes ***CTRL + X*** is required instead of just ***X***, if ***X*** doesn't work, try ***CTRL + X***
 
