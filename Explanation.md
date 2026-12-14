@@ -4,7 +4,7 @@ So, because IDA pro might be confusing for new people, and my writing style does
 
 Keybinds are a big thing in IDA, because, well, let's be honest, without them you aren't doing shit.
 
-Whenever I say "decompile" or sometimes "open function", the keybind I mean is ***F5***, that opens pseudo C code view showing the decompiled code of the specific function.
+Whenever I say "decompile" or sometimes "open function", the keybind I mean is ***F5***. That opens pseudo C code view, showing the decompiled code of the specific function.
 
 Whenever I say "string" or "search for string" I mean keybind ***SHIFT + F12***, which opens a list of all strings in the binary, then for "search" part, you have to press ***CTRL + F***, that will let you type and search for strings you need.
 
