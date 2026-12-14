@@ -26,7 +26,7 @@ Hex - hexadecimal, 0x is prefix indicating that number is HEX. base 16 number sy
 
 Dec - Decimal, normal base 10 system, 0-9
 
-Byte, word, dword, qword - 1, 2, 4 and 8 bytes
+Byte, word, dword, qword - 1, 2, 4 and 8 bytes and unk_ stands for unknown
 
 Ptr - pointer
 
