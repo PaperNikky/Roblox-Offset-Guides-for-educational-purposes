@@ -8,9 +8,9 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 
 > [!NOTE]
 >
-> **Updated to version-dd5930ab197f4590** (latest)
+> **Not updated to version-c1f9d027352b4852** (latest)
 >
-> **Updated to the latest!**
+> **Not updated to the latest, issues may occur**
 >
 > Please refer to [Explanation.md](https://github.com/papernikky/Roblox-Offset-Guides-for-educational-purposes/blob/main/Explanation.md) if you don't understand the keybinds or terminology used in my guides. If questions remain, feel free to reach out to me.
 >
