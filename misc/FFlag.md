@@ -74,3 +74,23 @@ shift f4 and ctrl for ```FLog::ValueGetSet<bool>::`vftable'```
 ```
 
 so the offset is 0x7054590
+
+# Any FFlag 
+
+fuck you kito
+
+find any fflag name, ill use `AuroraScriptAPI` because its short, find it
+
+```asm
+.rdata:00000000077C4D30 aAurorascriptap db 'AuroraScriptAPI',0  ; DATA XREF: .rdata:off_6BC2118↑o
+.rdata:00000000077C4D30                                         ; .data:00000000086BDC40↓o
+```
+second xref
+
+```asm
+.data:00000000086BDC38 qword_86BDC38   dq 306h                 ; DATA XREF: sub_1FEACF0+2D↑r
+.data:00000000086BDC38                                         ; sub_1FEACF0+E0↑r ...
+.data:00000000086BDC40                 dq offset aAurorascriptap ; "AuroraScriptAPI"
+```
+
+that qword_ or whatever it'll be IS THE OFFSET, so the offset is 0x86BDC38
