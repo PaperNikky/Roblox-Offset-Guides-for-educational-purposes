@@ -97,3 +97,11 @@ asm.rdata:0000000006FDDCA0 aInstancehandle_1 db 'InstanceHandle is not enabled y
 ```
 
 so the offset is 0x41A26F0
+
+# PushInstance
+
+string `Unable to create an Instance of type \"{}\""` first xref
+
+<img width="629" height="322" alt="image" src="https://github.com/user-attachments/assets/b5ae6dea-2f58-4578-aa02-9755b4b3a250" />
+
+so offset would be sub_1FFD5A0
