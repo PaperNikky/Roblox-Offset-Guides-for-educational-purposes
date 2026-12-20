@@ -15,7 +15,7 @@ so the offset is 0xEC7720
 
 # SphereCast
 
-search for string `Attempt to shapecast with distance %f. The maximum distance is %d`, second xref 
+search for string `Attempt to spherecast with radius %f. The maximum radius is %f`, second xref 
 ```asm
 .rdata:0000000006D327F0 aAttemptToSpher db 'Attempt to spherecast with radius %f. The maximum radius is %f.',0
 .rdata:0000000006D327F0                                         ; DATA XREF: sub_EC65E0+549↑o
