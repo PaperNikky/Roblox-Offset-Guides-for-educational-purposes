@@ -1,6 +1,6 @@
 # Roblox-Offsets-Guides-for-educational-purposes
 
-
+**Co-authored with [WorldNikky](https://github.com/WorldNikky)**
 
 Repository with various Roblox offsets guides, explaining how to find them and what they're used for internally.
 
