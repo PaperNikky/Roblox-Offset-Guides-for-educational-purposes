@@ -10,6 +10,8 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 >
 > **Updated to version-c1f9d027352b4852** (latest)
 >
+> **🎄 Taking a Christmas break. I'll be skipping the next Roblox build and resuming updates with the following one.**
+>
 > **Updated to the latest!**
 >
 > Please refer to [Explanation.md](https://github.com/papernikky/Roblox-Offset-Guides-for-educational-purposes/blob/main/Explanation.md) if you don't understand the keybinds or terminology used in my guides. If questions remain, feel free to reach out to me.
