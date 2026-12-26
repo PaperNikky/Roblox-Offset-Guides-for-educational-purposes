@@ -11,7 +11,7 @@ Repository with various Roblox offsets guides, explaining how to find them and w
 
 > [!NOTE]
 >
-> **Updated to version-c1f9d027352b4852** (latest)
+> **Updated to version-52ce6b53b208434f** (latest)
 >
 > **🎄 Taking a Christmas break. I'll be skipping the next Roblox build and resuming updates with the following one.**
 >
