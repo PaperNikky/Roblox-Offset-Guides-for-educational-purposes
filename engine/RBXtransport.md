@@ -399,7 +399,7 @@ string `failureFallbackToRbxTransport`, first xref
 # RBXTransportDecrypt
 
 
-stringy ```"[DFLog::RbxTransportQuicServerSocket] QuicServerSocket invalid retry token from {}"``` first xref decompile
+stringy ```[DFLog::RbxTransportQuicServerSocket] QuicServerSocket invalid retry token from {}``` first xref decompile
 
 ```c
 LABEL_73:
