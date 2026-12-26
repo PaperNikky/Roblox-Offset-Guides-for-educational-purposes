@@ -1,5 +1,8 @@
 # Roblox-Offsets-Guides-for-educational-purposes
 
+> [!TIP]
+> **If you found this interesting, a star would be appreciated.**
+
 **Co-authored with [WorldNikky](https://github.com/WorldNikky)**
 
 Repository with various Roblox offsets guides, explaining how to find them and what they're used for internally.
@@ -39,9 +42,6 @@ Roblox™ employees and engineers are directly allowed to use this repository to
 > **I PROVIDE HELP ONLY WITH MY GUIDES, PLEASE DON'T DM ME FOR UNRELATED STUFF**
 > 
 >**Do not be scared to contact me if you have questions or issues, I'm always happy to help!**
-
-> [!TIP]
-> **If you found this interesting, a star would be appreciated.**
 
 _This repository is licensed under the terms of the **PaperNikky Public License (PNPL-NC-1.0)**._
 
