@@ -3,11 +3,11 @@
 search for string `cannot change a protected metatable`, first xref decompile:
 
 ```c
-  if ( (unsigned int)sub_2701A50((__int64)a1, a2: 1, a3: (__int64)&qword_6E26E40, a4) != 0 ) // <-- sub_2701A50 is the offset
-    sub_26FFE40(a1, a2: "cannot change a protected metatable"); // <-- you're here
+  if ( (unsigned int)sub_24D3A30(a1, a2: 1, a3: "__metatable") != 0 ) // <-- the offset 
+    sub_24D10D0(a1, a2: "cannot change a protected metatable"); // <-- you're there
 ```
 
-so the offset is sub_2701A50
+so the offset is sub_24D3A30
 
 <details>
 
