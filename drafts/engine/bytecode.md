@@ -1,3 +1,8 @@
+# Bytecode signing notes (draft)
+
+> [!WARNING]
+> **Draft — incomplete and unverified.** The author says they are not sure what this material is for (`dont really know lol`), and the page records anchors without final verified offsets. It was moved out of the main guides during the 2026-12-30 cleanup. See the [drafts index](../README.md).
+
 stuff used in bytecode signing or something, dont really know lol
 
 # native::destroystring

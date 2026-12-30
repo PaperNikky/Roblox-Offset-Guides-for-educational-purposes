@@ -1,3 +1,8 @@
+# YARA notes (draft)
+
+> [!WARNING]
+> **Draft — incomplete and unverified.** This page was moved out of the main guides during the 2026-12-30 cleanup because the author described it as unfinished. It contains no verified offset table and has not been checked against the current Roblox build. See the [drafts index](../README.md).
+
 hi this is cool bc theres not much info on yara apparently so yeah lmao, names are not mine so dont blame me
 
 # kYara
@@ -109,4 +114,3 @@ so that sub_ in else block is kPkt
 # kIdJson
 
 string `Unable to download sound data` first xref is it
-
