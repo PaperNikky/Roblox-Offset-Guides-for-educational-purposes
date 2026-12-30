@@ -1,10 +1,13 @@
 # getLuauSecurityFlags
 
+> [!WARNING]
+> **Draft — contains an unresolved placeholder and is unverified.** The author is unsure whether this offset is useful. It was moved out of the main guides during the 2026-12-30 cleanup. See the [drafts index](../README.md).
+
 apparently it's an offset and idk if its any useful but i'll add it because i can
 
 string "FrameRateManager", LAST xref, last well actual xref, not rdata
 
-scroll till the end, search for 0.0000009536743f, or well, v__ * 0.________ or something
+scroll till the end, search for 0.0000009536743f, or well, a pattern like v__ * 0.0000009536743f
 
 ```c
 LABEL_51:
@@ -62,3 +65,6 @@ LABEL_59:
 ```
 
 so the offset is 0x425F880, i do NOT know if this is useful, and this is not getluastate its something else
+
+> [!NOTE]
+> **Placeholder note:** the original note wrote the float pattern as `0.________`. The explicit `0.0000009536743f` above is the intended anchor, and it still needs to be verified. The author also notes this may not be `getLuauSecurityFlags` at all; treat the name and usefulness as unconfirmed.
