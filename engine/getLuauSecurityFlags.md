@@ -1,6 +1,6 @@
 # getLuauSecurityFlags
 
-apparently it's an offset and idk if its any useful but i'll add it because i can
+it IS very useful as it can be used to get luau violation flags which can be used in [luau violation reader](https://github.com/PaperNikky/Luau-Violation-Reader)
 
 string "FrameRateManager", LAST xref, last well actual xref, not rdata
 
